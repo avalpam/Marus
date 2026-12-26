@@ -1,0 +1,36 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+  <title>Felicitaci&oacuten</title>
+
+  
+  
+  <script src="http://api.html5media.info/1.1.5/html5media.min.js"></script>
+  
+  <script>
+	var i = 0;
+	var sonido = new Audio();
+	var audio = document.createElement("audio");
+
+	function Tocar() {
+
+	  if (audio != null && audio.canPlayType && audio.canPlayType("audio/mpeg"))
+	  {
+          audio.src = "Navidad.mp3";
+          audio.play();
+	  } 
+     		
+ 	}
+
+  </script>
+  
+  <style type="text/css">
+	#background{position:absolute; z-index:1; width:100%; height:auto; max-height:100%}
+
+  </style>
+</head><body onload="Tocar()" style="color: rgb(0, 0, 0); background-color: rgb(59, 60, 55); vertical-align: middle;" alink="#000099" link="#000099" vlink="#990099">
+<!--audio autoplay=""src="Navidad.mp3" preload="none"--><!--/audio-->
+<img id="background" src="Navidad2026.jpg" onclick="Tocar()"><br>
+
+<br>
+
+</body></html>
